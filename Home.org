@@ -1,0 +1,3 @@
+Welcome to the raspberry wiki!
+
+This is where you'll find tips , tricks , roadmaps ,and examples.
