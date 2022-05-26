@@ -1,6 +1,5 @@
 This is the roadmap for all planned versions 
 ## 0.1 
    - [X] mvp of the framework
-   - [ ] mvp of the docs
-   - [ ] simplify `AccpetedCommands` to leave some defaults
+   - [X] mvp of the docs
    - [ ] document to source file more
