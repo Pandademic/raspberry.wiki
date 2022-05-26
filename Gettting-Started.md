@@ -17,7 +17,7 @@ cli handler(s) set
 ```` 
 ### Explanation of the structure
 
-### program functionality defined or imported
+##### program functionality defined or imported
 this is where you would define the functions the your cli calls each time it receives a command.
 
 ##### cli definition
@@ -36,7 +36,7 @@ Example:
 ```go
 cli.Setup()
 ``` 
-### cli handler(s) set
+##### cli handler(s) set
 
 This is where you define handlers to run your functions(that you defined earlier) on the vent of a command , with the following syntax
 
