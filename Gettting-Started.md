@@ -1,0 +1,51 @@
+This article assumes you have a proper [Go enviorment](https://go.dev) setup , as well as a good understanding of the go directory structure.
+
+
+### Obtaining the framework
+
+To obtain raspberry , all one must do is a simple `go get github.com/pandademic/raspberry` while in a go source directory.
+
+### Getting started
+
+A raspberry program has the following structure
+
+```
+program function defined or imported
+cli definition
+cli setup called
+cli handler(s) set
+```` 
+### Explanation of the structure
+
+### program functionality defined or imported
+this is where you would define the functions the your cli calls each time it receives a command.
+
+##### cli definition
+
+A cli definition is when you define a variable of type `raspberry.Cli`
+
+Example:
+```go
+cli := rasberry.Cli{AcceptedCommands:[]string{"-v","version","-h","help","hi","hello"},HelpMsg:"Available commands:\n-h\nhelp\n-v\nversion\nhi\nhello",Version:0.1}
+```
+##### cli Setup
+This is probably the easiest one.
+This is where you call the `Setup()` method of your cli variable.
+
+Example:
+```go
+cli.Setup()
+``` 
+### cli handler(s) set
+
+This is where you define handlers to run your functions(that you defined earlier) on the vent of a command , with the following syntax
+
+```go
+cli.SetHandler("command name here , case sensitive",name_of_the_function_without_parenthesis)
+```
+
+### A note about Handlers and program functionality
+
+Some functionality , like `-h` or `-v` does not need to defined [(See the whole list)](https://github.com/Pandademic/raspberry/wiki/Tip:-Functions-you-don't-need-to-define)
+
+Keep in mind however , that they still need to be added to available commands(Unless for some reason you don't want them to be available). This is **NOT** a bug , it's by design , so that if for some reason you don't want it , you don't have to take it.
