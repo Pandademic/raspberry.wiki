@@ -46,6 +46,6 @@ cli.SetHandler("command name here , case sensitive",name_of_the_function_without
 
 ### A note about Handlers and program functionality
 
-Some functionality , like `-h` or `-v` does not need to defined [(See the whole list)](https://github.com/Pandademic/raspberry/wiki/Tip:-Functions-you-don't-need-to-define)
+Some functionality , like `-h` or `-v` does not need to defined [(See the whole list)](https://github.com/Pandademic/raspberry/wiki/Tips#functions-you-dont-need-to-define=)
 
 Keep in mind however , that they still need to be added to available commands(Unless for some reason you don't want them to be available). This is **NOT** a bug , it's by design , so that if for some reason you don't want it , you don't have to take it.
