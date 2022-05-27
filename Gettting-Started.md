@@ -49,3 +49,37 @@ cli.SetHandler("command name here , case sensitive",name_of_the_function_without
 Some functionality , like `-h` or `-v` does not need to defined [(See the whole list)](https://github.com/Pandademic/raspberry/wiki/Tips#functions-you-dont-need-to-define=)
 
 Keep in mind however , that they still need to be added to available commands(Unless for some reason you don't want them to be available). This is **NOT** a bug , it's by design , so that if for some reason you don't want it , you don't have to take it.
+
+### A little more advanced: Handling arguments
+
+Do you remember the small greeting program in the readme , that we essentially replicated above?
+
+Let's make that a little more advanced!
+
+##### Arguments
+You might be wondering , "Hmmmmm.... most CLI's need arguments. Where are here?"
+
+Well of course , raspberry has support for them!
+
+Raspberry provides an array called `Args` with the argument provided to your program , excluding the name of it and the command provided
+
+You can use it like so:
+```go
+// the cli was called like so:
+// greeter hello bob tom tim
+raspberry.Args[0] // bob
+raspberry.Args[1] // tom
+raspberry.Args[2] // tim
+```
+### A challenger approaches!
+
+Now I have a nice challenge for you!
+
+Based on what you learnt above , can you edit the greeter program to greet by name?
+
+I'll call it on the command line , like this:
+` greeter hello atha`
+and it should respond like so:
+` Hello atha!`
+
+*Hint: the related source code is linked below....*
