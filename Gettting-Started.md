@@ -83,3 +83,9 @@ and it should respond like so:
 ` Hello atha!`
 
 *Hint: the related source code is linked below....*
+
+[Source code link #1]( https://github.com/Pandademic/raspberry/blob/main/main.go#L40-L43=)
+
+[Source code link #2](https://github.com/Pandademic/raspberry/blob/main/main.go#L49-L50=)
+
+Happy coding!
